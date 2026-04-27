@@ -1,41 +1,41 @@
-# 🚀 FULL STACK ROADMAP (Frontend → Full System)
+# 🚀 FULL STACK ROADMAP (Frontend → Full System with Flutter)
 
 ## 🗓️ WEEK 1 — Backend Basics (Go)
 
 ### Day 1
 
-- HTTP näme?
-- Request / Response näme?
-- REST API düşün
+- What is HTTP?
+- What is Request / Response?
+- Understand REST API basics
 
 ### Day 2
 
-- Go syntax (basic)
-- Simple server ýaz (hello world)
+- Learn Go syntax (basics)
+- Write a simple server (hello world)
 
 ### Day 3
 
-- Gin framework öwren
-- GET / POST endpoint ýaz
+- Learn Gin framework
+- Create GET / POST endpoints
 
 ### Day 4
 
-- JSON bilen işleş
-- Request body parse et
+- Work with JSON
+- Parse request body
 
 ### Day 5
 
-- CRUD API ýaz (users ýa-da products)
+- Build CRUD API (users or products)
 
 ### Day 6
 
-- Middleware näme?
-- Logging middleware goş
+- What is middleware?
+- Add logging middleware
 
 ### Day 7
 
-- Mini project:
-  - Simple API (users + login mock)
+- Mini Project:
+  - Simple API (users + mock login)
 
 ---
 
@@ -50,30 +50,30 @@
 ### Day 2
 
 - WHERE / ORDER BY
-- JOIN düşün
+- Understand JOIN
 
 ### Day 3
 
-- Table design (relations)
+- Table design (relationships)
 
 ### Day 4
 
-- PostgreSQL gur
-- Go bilen connect et
+- Install PostgreSQL
+- Connect Go to database
 
 ### Day 5
 
-- GORM öwren
-- Model ýaz
+- Learn GORM
+- Create models
 
 ### Day 6
 
-- CRUD + DB birleşdir
+- Connect CRUD with database
 
 ### Day 7
 
-- Mini project:
-  - API + DB birleşdirilen
+- Mini Project:
+  - API + Database integration
 
 ---
 
@@ -81,12 +81,12 @@
 
 ### Day 1
 
-- Authentication flow düşün
+- Understand authentication flow
 
 ### Day 2
 
-- JWT näme?
-- Login / register ýaz
+- What is JWT?
+- Implement login / register
 
 ### Day 3
 
@@ -94,8 +94,8 @@
 
 ### Day 4
 
-- System design basics:
-  - Frontend → Backend → DB flow
+- System Design basics:
+  - Frontend → Backend → Database flow
 
 ### Day 5
 
@@ -103,11 +103,11 @@
 
 ### Day 6
 
-- Clean architecture (basic)
+- Basic clean architecture
 
 ### Day 7
 
-- Mini project:
+- Mini Project:
   - Auth + CRUD system
 
 ---
@@ -116,15 +116,15 @@
 
 ### Day 1
 
-- Docker näme?
+- What is Docker?
 
 ### Day 2
 
-- Dockerfile ýaz
+- Write Dockerfile
 
 ### Day 3
 
-- Docker Compose (DB + backend)
+- Docker Compose (backend + database)
 
 ### Day 4
 
@@ -132,16 +132,15 @@
 
 ### Day 5
 
-- Deploy:
-  - Backend (Render / Railway)
+- Deploy backend (Render / Railway)
 
 ### Day 6
 
-- Frontend deploy (Vercel)
+- Deploy frontend (Vercel)
 
 ### Day 7
 
-- Full project live et
+- Make full project live
 
 ---
 
@@ -149,7 +148,7 @@
 
 ### Day 1
 
-- Flutter install
+- Install Flutter
 - UI basics
 
 ### Day 2
@@ -162,7 +161,7 @@
 
 ### Day 4
 
-- API fetch (Dio / http)
+- API requests (Dio / http)
 
 ### Day 5
 
@@ -170,11 +169,11 @@
 
 ### Day 6
 
-- Auth UI
+- Build authentication UI
 
 ### Day 7
 
-- Backend API bilen connect et
+- Connect to backend API
 
 ---
 
@@ -182,9 +181,9 @@
 
 ### Build:
 
-- Auth system
+- Authentication system
 - Product list
-- Add / edit / delete
+- Add / edit / delete features
 - Admin panel
 - Mobile app (Flutter)
 
@@ -201,14 +200,14 @@
 
 # 🤖 AI RULES (IMPORTANT)
 
-- AI = kömekçi, sen = kontrol
+- AI is a tool, you are the decision maker
 
-- Her gelen kod:
-  - OKU
-  - DÜŞÜN
-  - TEST ET
+- Always:
+  - Read the code
+  - Understand the code
+  - Test the code
 
-- Prompt ýazmagy öwren:
+- Learn how to write good prompts:
   - "Write production-ready code"
   - "Explain step by step"
   - "Add error handling"
@@ -217,8 +216,8 @@
 
 # ✅ RESULT
 
-Bu plany gutarsaň:
+After completing this roadmap:
 
-- Sen full-stack developer bolarsyň
-- Mobile app edip bilersiň
-- AI bilen tiz proýekt gurarsyň
+- You can build full-stack applications
+- You can build mobile apps
+- You can use AI effectively in real projects
